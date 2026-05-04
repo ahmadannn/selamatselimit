@@ -1,0 +1,130 @@
+/* Hero */
+.hero {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  margin-top: -85px; /* Pull up behind navbar */
+  padding-top: 85px;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 600px;
+  padding: 2rem;
+}
+
+.hero-title {
+  color: white;
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+}
+
+/* Featured Works */
+.featured-works {
+  padding: 6rem 2rem;
+}
+
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.masonry-item {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.masonry-item:hover {
+  transform: scale(1.02);
+}
+
+.mt-8 { margin-top: 3rem; }
+
+/* Special Offers */
+.bg-gray {
+  background-color: #f5f5f5;
+  padding: 6rem 0;
+}
+
+.offers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+}
+
+.offers-desc {
+  max-width: 300px;
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  text-align: right;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.offer-card {
+  background: white;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.offer-icon {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.offer-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.offer-text {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex: 1;
+}
+
+.offer-link {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  display: inline-block;
+  border-bottom: 1px solid var(--color-black);
+  padding-bottom: 0.25rem;
+  align-self: flex-start;
+}

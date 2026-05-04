@@ -1,0 +1,323 @@
+.booking-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.booking-header {
+  margin-bottom: 4rem;
+}
+
+.booking-title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.booking-subtitle {
+  color: var(--color-text-secondary);
+  max-width: 500px;
+}
+
+.booking-layout {
+  display: flex;
+  gap: 4rem;
+  position: relative;
+}
+
+.booking-form {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+/* Steps */
+.step-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.step-num {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+}
+
+/* Packages */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.package-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.package-card.selected {
+  border-color: var(--color-black);
+}
+
+.package-img-wrapper {
+  position: relative;
+  aspect-ratio: 4/5;
+}
+
+.package-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.check-circle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 24px;
+  height: 24px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+}
+
+.package-info {
+  padding: 1.5rem;
+}
+
+.package-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.package-header h3 {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+}
+
+.package-info p {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+/* Calendar */
+.calendar-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  padding: 2rem;
+  max-width: 400px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.cal-btn {
+  color: var(--color-text-secondary);
+}
+
+.cal-month {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.cal-day-name {
+  font-size: 0.6rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+}
+
+.cal-cell {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.cal-cell.empty {
+  color: #ccc;
+  cursor: default;
+}
+
+.cal-cell:not(.empty):hover {
+  background: #f5f5f5;
+}
+
+.cal-cell.selected {
+  background: black;
+  color: white;
+}
+
+/* Times */
+.times-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.time-btn {
+  border: 1px solid var(--color-border);
+  padding: 1rem;
+  background: white;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.time-btn.selected {
+  background: black;
+  color: white;
+  border-color: black;
+}
+
+/* Location */
+.loc-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.loc-field {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.5rem;
+}
+
+.loc-icon {
+  margin-right: 1rem;
+  color: var(--color-text-secondary);
+}
+
+.loc-field input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Sidebar */
+.booking-sidebar {
+  flex: 1;
+}
+
+.summary-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  padding: 2.5rem;
+  position: sticky;
+  top: 120px;
+}
+
+.summary-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1.5rem;
+}
+
+.summary-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 2rem;
+}
+
+.sum-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sum-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+}
+
+.sum-value {
+  font-size: 0.9rem;
+}
+
+.summary-total {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.total-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+}
+
+.total-price {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+}
+
+.summary-footer {
+  font-size: 0.65rem;
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .booking-layout {
+    flex-direction: column;
+  }
+  .summary-card {
+    position: static;
+  }
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+}
